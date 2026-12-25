@@ -1,6 +1,6 @@
 cask "github-monitor" do
-  version "0.2.33"
-  sha256 "5a1c7f602c4f824534230e659a62f42aabd0fa6c3512753f4190a81cd9567ebf"
+  version "0.2.35"
+  sha256 "5feb16b8c607c872b964eda5041dad2eb28bdc044506e2f29c22f91ed735a059"
 
   url "https://github.com/adampeterhiggins/github-monitor/releases/download/v#{version}/github-monitor_#{version}_universal.dmg"
   name "GitHub Monitor"
